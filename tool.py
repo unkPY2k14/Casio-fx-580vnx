@@ -13,6 +13,6 @@ for i in hex_input:
         ket_qua += TOKEN_TABLE[i]
     else:
         ket_qua += Fore.RED + "× chuoi co Hex khong ton tai ×"
-        print('☾༒꧁ERROR ꧂༒☾')
+        print('@')
 
 print(ket_qua)
